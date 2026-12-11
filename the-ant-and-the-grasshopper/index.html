@@ -123,6 +123,9 @@
 </div>
 
 <script>
+  /* A refresh opens at the top of the page (Marcos 12/10: "when i refresh, why is it starting there"; 12/11 "Yes, all 38"):
+     Chrome otherwise puts a refreshed page back near where it was scrolled. */
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   /* A share link (…/the-ant-and-the-grasshopper/?share=<code>) is handed on to the step that is opened. */
   /* ⬇ OPEN THE TEST: set TEST_OPEN = true here AND in ant-grasshopper-unit-test/script.js (same push). */
   var TEST_OPEN = false;   // CLOSED until Marcos says open (built 12/7)
